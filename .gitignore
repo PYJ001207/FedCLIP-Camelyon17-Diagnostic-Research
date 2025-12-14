@@ -1,0 +1,6 @@
+# 원본 데이터셋 절대 무시
+camelyon17_v1.0/
+
+# 압축파일 무시
+camelyon17_v1.0.tar.gz
+
